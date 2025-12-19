@@ -1,0 +1,10 @@
+build/
+classes/
+dist/
+.settings/
+.project
+.classpath
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
